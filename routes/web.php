@@ -17,6 +17,7 @@ use App\Livewire\Admin\Quizz as AdminQuizz;
 use App\Livewire\Admin\Leaderboard as AdminLeaderboard;
 use App\Livewire\Admin\About as AdminAbout;
 use Illuminate\Support\Facades\Auth;
+use App\Livewire\Admin\Quizmanager;
 
 Route::get('/', function () {
     return redirect('/login');
@@ -54,6 +55,7 @@ Route::middleware(['auth', 'isAdmin'])->group(function () {
 
 Route::middleware(['auth', 'isAdmin'])->group(function () {
     Route::get('/admin/about',AdminAbout::class )->name('admin.about');
+    Route::get('/admin/quizmanager', Quizmanager::class)->name('admin.quizmanager');
 });
 
 // Halaman yang butuh login

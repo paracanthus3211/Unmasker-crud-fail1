@@ -69,6 +69,11 @@
 </head>
 <body>
   <div class="quiz-page">
+    <div style="position: absolute; right: 50px; top: 80px;">
+<button style="background-color: #4CAF50; border: none; color: white; padding: 15px 32px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; border-radius: 8px; box-shadow: 0 4px #999;">
+  <a href="/admin/quizmanager" style="text-decoration: none; color: white; font-size: 20px;">Input soal</a>
+</button>
+    </div>
     <div class="level-container">
       @for ($i = 1; $i <= 10; $i++)
         <button class="level-btn level{{ $i }}" onclick="goToLevel({{ $i }})"></button>
